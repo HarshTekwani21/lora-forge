@@ -3,11 +3,11 @@
 from __future__ import annotations
 
 import copy
-from typing import List, Optional
+from typing import List
 
 import torch
 
-from .data import CharTokenizer, make_finetune_batch, prompt_of
+from .data import CharTokenizer, make_finetune_batch
 from .lora import LoRALinear
 
 
