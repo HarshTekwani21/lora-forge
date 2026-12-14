@@ -1,0 +1,8 @@
+{
+  "rank": 8,
+  "alpha": 16.0,
+  "pretrain_steps": 200,
+  "finetune_steps": 200,
+  "lr_lora": 0.005,
+  "seq_len": 96
+}

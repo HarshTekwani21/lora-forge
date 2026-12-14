@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lora-forge"
+version = "0.1.0"
+description = "Parameter-efficient fine-tuning from scratch: hand-rolled LoRA adapters on a tiny GPT, base-vs-tuned evaluation"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.0"]
+
+[project.scripts]
+lora-forge = "lora_forge.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["lora_forge*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
